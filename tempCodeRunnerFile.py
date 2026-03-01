@@ -1,0 +1,1 @@
+john.remove_phone("1112223333")
